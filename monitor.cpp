@@ -12,7 +12,7 @@ const float THRESHOLD = 60.0;
 const int CONSECUTIVE_LIMIT = 5;
 const int CHECK_INTERVAL = 180; // 3 minutes
 const int COOLDOWN_SECONDS = 3600; // 1 hour cooldown
-const string TOPIC_URL = "https://ntfy.sh/[YOUR_TOPIC]"; // Update this!
+const string TOPIC_URL = "https://ntfy.sh/pi-temp-alert-99x"; // Update this!
 
 void sendAlert(float temp) {
     CURL* curl = curl_easy_init();

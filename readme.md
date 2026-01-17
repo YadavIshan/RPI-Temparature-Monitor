@@ -24,6 +24,16 @@ sudo apt install build-essential libcurl4-openssl-dev
 
 ## Setup Instructions
 
+### Automated Setup (Recommended)
+Run the included setup script to install dependencies, compile, and install the service automatically:
+
+```bash
+chmod +x setup.sh
+./setup.sh
+```
+
+### Manual Setup
+
 ### 1. iPhone Setup
 Download the ntfy app from the App Store.
 
